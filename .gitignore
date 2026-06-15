@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated outputs can be reproduced with run_pipeline.py.
+data/raw/*.csv
+data/processed/*.csv
+outputs/charts/*.png
+outputs/reports/*.csv
+outputs/reports/*.md
+outputs/fmea/*.csv
+outputs/fmea/*.xlsx
+outputs/sop/*.md
+
+# Keep directory structure in Git.
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!outputs/charts/.gitkeep
+!outputs/reports/.gitkeep
+!outputs/fmea/.gitkeep
+!outputs/sop/.gitkeep
